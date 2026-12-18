@@ -1,0 +1,285 @@
+﻿id_devolucion,id_orden,motivo_devolucion,costo_retorno_mxn
+501,10011,Paquete dañado en tránsito,176.88
+502,10017,Paquete dañado en tránsito,154.06
+503,10020,Retraso en entrega,176.07
+504,10043,Retraso en entrega,341.52
+505,10044,Retraso en entrega,297.62
+506,10053,Paquete dañado en tránsito,157.41
+507,10064,Paquete dañado en tránsito,317.64
+508,10068,Retraso en entrega,164.0
+509,10103,Paquete dañado en tránsito,174.67
+510,10105,Paquete dañado en tránsito,233.87
+511,10117,Dirección no localizada,142.75
+512,10129,Retraso en entrega,335.19
+513,10132,Paquete dañado en tránsito,151.25
+514,10138,Paquete dañado en tránsito,239.65
+515,10162,Dirección no localizada,194.77
+516,10170,Dirección no localizada,142.75
+517,10176,Retraso en entrega,234.59
+518,10180,Cliente rechazó pedido,129.83
+519,10181,Dirección no localizada,251.89
+520,10187,Paquete dañado en tránsito,212.62
+521,10210,Cliente rechazó pedido,179.13
+522,10213,Paquete dañado en tránsito,225.33
+523,10215,Retraso en entrega,125.75
+524,10217,Dirección no localizada,125.75
+525,10226,Cliente rechazó pedido,364.09
+526,10227,Retraso en entrega,214.15
+527,10251,Paquete dañado en tránsito,125.75
+528,10259,Dirección no localizada,296.98
+529,10261,Cliente rechazó pedido,151.25
+530,10265,Retraso en entrega,219.04
+531,10283,Retraso en entrega,295.75
+532,10284,Retraso en entrega,129.45
+533,10289,Paquete dañado en tránsito,148.87
+534,10291,Cliente rechazó pedido,221.97
+535,10310,Paquete dañado en tránsito,183.72
+536,10315,Cliente rechazó pedido,125.75
+537,10318,Dirección no localizada,399.11
+538,10323,Paquete dañado en tránsito,142.75
+539,10324,Retraso en entrega,220.14
+540,10326,Retraso en entrega,168.25
+541,10329,Retraso en entrega,171.82
+542,10342,Retraso en entrega,195.11
+543,10348,Retraso en entrega,249.98
+544,10357,Retraso en entrega,227.07
+545,10384,Paquete dañado en tránsito,320.4
+546,10391,Paquete dañado en tránsito,173.82
+547,10392,Retraso en entrega,185.76
+548,10394,Dirección no localizada,447.56
+549,10402,Paquete dañado en tránsito,132.04
+550,10403,Dirección no localizada,164.0
+551,10407,Dirección no localizada,169.78
+552,10421,Dirección no localizada,280.2
+553,10426,Cliente rechazó pedido,138.07
+554,10439,Retraso en entrega,198.0
+555,10442,Retraso en entrega,205.65
+556,10453,Retraso en entrega,191.92
+557,10469,Paquete dañado en tránsito,188.99
+558,10477,Paquete dañado en tránsito,295.75
+559,10478,Paquete dañado en tránsito,168.25
+560,10485,Retraso en entrega,156.9
+561,10488,Paquete dañado en tránsito,198.0
+562,10494,Paquete dañado en tránsito,125.75
+563,10498,Retraso en entrega,252.91
+564,10502,Paquete dañado en tránsito,151.25
+565,10529,Cliente rechazó pedido,151.25
+566,10537,Dirección no localizada,172.5
+567,10544,Retraso en entrega,266.17
+568,10548,Cliente rechazó pedido,159.03
+569,10552,Retraso en entrega,151.93
+570,10573,Paquete dañado en tránsito,249.0
+571,10575,Retraso en entrega,322.31
+572,10577,Cliente rechazó pedido,232.6
+573,10585,Retraso en entrega,154.99
+574,10592,Retraso en entrega,156.35
+575,10593,Cliente rechazó pedido,151.25
+576,10596,Paquete dañado en tránsito,541.57
+577,10599,Dirección no localizada,155.33
+578,10608,Retraso en entrega,263.54
+579,10620,Paquete dañado en tránsito,151.25
+580,10624,Cliente rechazó pedido,183.3
+581,10639,Paquete dañado en tránsito,269.57
+582,10644,Dirección no localizada,142.75
+583,10647,Cliente rechazó pedido,273.65
+584,10669,Dirección no localizada,179.47
+585,10673,Retraso en entrega,161.62
+586,10681,Retraso en entrega,164.0
+587,10682,Retraso en entrega,125.75
+588,10689,Paquete dañado en tránsito,326.69
+589,10694,Cliente rechazó pedido,169.78
+590,10695,Paquete dañado en tránsito,176.03
+591,10709,Cliente rechazó pedido,125.75
+592,10732,Dirección no localizada,161.24
+593,10733,Cliente rechazó pedido,262.09
+594,10734,Cliente rechazó pedido,151.25
+595,10737,Dirección no localizada,170.97
+596,10744,Cliente rechazó pedido,225.03
+597,10746,Dirección no localizada,226.05
+598,10748,Dirección no localizada,151.25
+599,10751,Dirección no localizada,276.88
+600,10753,Dirección no localizada,142.58
+601,10773,Retraso en entrega,125.75
+602,10793,Paquete dañado en tránsito,157.79
+603,10798,Retraso en entrega,300.51
+604,10802,Retraso en entrega,126.98
+605,10809,Paquete dañado en tránsito,293.71
+606,10815,Cliente rechazó pedido,226.56
+607,10823,Dirección no localizada,160.26
+608,10825,Retraso en entrega,177.43
+609,10828,Dirección no localizada,303.14
+610,10839,Cliente rechazó pedido,159.07
+611,10846,Dirección no localizada,268.72
+612,10853,Dirección no localizada,278.41
+613,10857,Retraso en entrega,125.75
+614,10868,Retraso en entrega,268.89
+615,10884,Paquete dañado en tránsito,188.65
+616,10885,Retraso en entrega,157.54
+617,10893,Retraso en entrega,298.21
+618,10903,Cliente rechazó pedido,224.35
+619,10929,Dirección no localizada,133.23
+620,10937,Retraso en entrega,152.61
+621,10960,Retraso en entrega,148.91
+622,10974,Paquete dañado en tránsito,136.63
+623,10978,Retraso en entrega,208.37
+624,10990,Dirección no localizada,147.51
+625,10997,Retraso en entrega,428.86
+626,11006,Dirección no localizada,303.82
+627,11008,Dirección no localizada,227.66
+628,11014,Paquete dañado en tránsito,287.8
+629,11016,Dirección no localizada,157.79
+630,11042,Retraso en entrega,323.63
+631,11043,Paquete dañado en tránsito,168.25
+632,11046,Dirección no localizada,198.51
+633,11080,Dirección no localizada,175.05
+634,11081,Retraso en entrega,125.75
+635,11099,Retraso en entrega,151.25
+636,11125,Retraso en entrega,190.73
+637,11127,Paquete dañado en tránsito,151.63
+638,11129,Dirección no localizada,332.3
+639,11140,Paquete dañado en tránsito,203.02
+640,11144,Dirección no localizada,162.47
+641,11163,Retraso en entrega,165.19
+642,11193,Cliente rechazó pedido,212.24
+643,11197,Paquete dañado en tránsito,446.11
+644,11205,Retraso en entrega,149.17
+645,11206,Paquete dañado en tránsito,142.75
+646,11232,Paquete dañado en tránsito,258.52
+647,11234,Retraso en entrega,279.6
+648,11242,Dirección no localizada,142.75
+649,11248,Cliente rechazó pedido,202.42
+650,11264,Retraso en entrega,596.82
+651,11265,Paquete dañado en tránsito,245.6
+652,11269,Retraso en entrega,209.3
+653,11282,Cliente rechazó pedido,168.25
+654,11287,Retraso en entrega,199.44
+655,11298,Retraso en entrega,243.6
+656,11301,Paquete dañado en tránsito,338.42
+657,11309,Retraso en entrega,133.91
+658,11334,Retraso en entrega,487.68
+659,11337,Retraso en entrega,400.81
+660,11339,Retraso en entrega,207.44
+661,11354,Retraso en entrega,151.25
+662,11363,Cliente rechazó pedido,303.91
+663,11375,Cliente rechazó pedido,201.27
+664,11379,Paquete dañado en tránsito,205.65
+665,11385,Paquete dañado en tránsito,172.97
+666,11402,Dirección no localizada,419.17
+667,11405,Paquete dañado en tránsito,179.6
+668,11423,Retraso en entrega,154.95
+669,11428,Dirección no localizada,125.75
+670,11434,Retraso en entrega,463.54
+671,11435,Paquete dañado en tránsito,191.92
+672,11444,Paquete dañado en tránsito,297.62
+673,11458,Paquete dañado en tránsito,192.56
+674,11462,Dirección no localizada,188.35
+675,11470,Dirección no localizada,154.1
+676,11475,Cliente rechazó pedido,224.35
+677,11477,Dirección no localizada,184.91
+678,11482,Retraso en entrega,287.76
+679,11486,Dirección no localizada,171.82
+680,11491,Dirección no localizada,125.75
+681,11493,Paquete dañado en tránsito,198.0
+682,11498,Paquete dañado en tránsito,224.52
+683,11506,Retraso en entrega,268.46
+684,11508,Cliente rechazó pedido,200.0
+685,11535,Cliente rechazó pedido,195.11
+686,11539,Paquete dañado en tránsito,280.28
+687,11541,Retraso en entrega,125.75
+688,11556,Dirección no localizada,325.5
+689,11561,Paquete dañado en tránsito,289.97
+690,11566,Paquete dañado en tránsito,277.98
+691,11570,Dirección no localizada,127.11
+692,11577,Dirección no localizada,289.8
+693,11583,Retraso en entrega,328.86
+694,11584,Dirección no localizada,169.61
+695,11585,Dirección no localizada,198.0
+696,11612,Paquete dañado en tránsito,201.57
+697,11647,Retraso en entrega,215.68
+698,11655,Retraso en entrega,230.56
+699,11657,Retraso en entrega,401.74
+700,11663,Retraso en entrega,230.81
+701,11674,Retraso en entrega,207.1
+702,11694,Paquete dañado en tránsito,249.6
+703,11698,Retraso en entrega,253.04
+704,11699,Retraso en entrega,210.41
+705,11711,Paquete dañado en tránsito,295.75
+706,11718,Retraso en entrega,185.25
+707,11736,Dirección no localizada,357.63
+708,11737,Paquete dañado en tránsito,283.51
+709,11739,Retraso en entrega,227.92
+710,11762,Retraso en entrega,306.5
+711,11811,Dirección no localizada,128.22
+712,11816,Retraso en entrega,251.89
+713,11840,Cliente rechazó pedido,171.06
+714,11848,Dirección no localizada,314.24
+715,11850,Retraso en entrega,261.32
+716,11864,Paquete dañado en tránsito,220.65
+717,11903,Dirección no localizada,151.25
+718,11907,Retraso en entrega,125.75
+719,11914,Retraso en entrega,126.98
+720,11918,Paquete dañado en tránsito,205.9
+721,11921,Cliente rechazó pedido,451.04
+722,11931,Retraso en entrega,571.32
+723,11932,Paquete dañado en tránsito,297.79
+724,11942,Retraso en entrega,149.34
+725,11946,Paquete dañado en tránsito,141.77
+726,11951,Dirección no localizada,251.21
+727,11956,Paquete dañado en tránsito,139.31
+728,11982,Dirección no localizada,168.21
+729,11994,Retraso en entrega,125.75
+730,12001,Dirección no localizada,213.47
+731,12004,Retraso en entrega,216.53
+732,12008,Dirección no localizada,223.08
+733,12016,Dirección no localizada,125.75
+734,12030,Dirección no localizada,217.04
+735,12034,Retraso en entrega,286.4
+736,12054,Dirección no localizada,254.61
+737,12065,Paquete dañado en tránsito,163.7
+738,12089,Cliente rechazó pedido,183.55
+739,12092,Retraso en entrega,481.14
+740,12094,Dirección no localizada,176.03
+741,12099,Retraso en entrega,143.43
+742,12108,Paquete dañado en tránsito,197.79
+743,12114,Retraso en entrega,179.98
+744,12123,Retraso en entrega,157.71
+745,12130,Retraso en entrega,142.75
+746,12132,Retraso en entrega,242.46
+747,12135,Retraso en entrega,176.07
+748,12145,Dirección no localizada,254.95
+749,12157,Paquete dañado en tránsito,360.22
+750,12159,Dirección no localizada,212.62
+751,12172,Paquete dañado en tránsito,254.78
+752,12184,Dirección no localizada,249.0
+753,12193,Paquete dañado en tránsito,221.63
+754,12197,Retraso en entrega,125.75
+755,12221,Paquete dañado en tránsito,220.14
+756,12225,Dirección no localizada,263.11
+757,12229,Paquete dañado en tránsito,331.45
+758,12231,Dirección no localizada,325.67
+759,12242,Dirección no localizada,174.5
+760,12260,Paquete dañado en tránsito,151.25
+761,12271,Dirección no localizada,345.14
+762,12280,Dirección no localizada,297.11
+763,12283,Retraso en entrega,284.91
+764,12286,Paquete dañado en tránsito,245.77
+765,12303,Dirección no localizada,344.54
+766,12313,Paquete dañado en tránsito,203.27
+767,12324,Cliente rechazó pedido,132.55
+768,12325,Retraso en entrega,161.62
+769,12329,Dirección no localizada,292.14
+770,12334,Dirección no localizada,314.24
+771,12341,Dirección no localizada,250.36
+772,12357,Paquete dañado en tránsito,152.86
+773,12370,Paquete dañado en tránsito,144.24
+774,12376,Paquete dañado en tránsito,169.27
+775,12385,Paquete dañado en tránsito,153.8
+776,12388,Cliente rechazó pedido,168.25
+777,12391,Retraso en entrega,225.37
+778,12411,Paquete dañado en tránsito,146.83
+779,12418,Retraso en entrega,144.45
+780,12451,Paquete dañado en tránsito,177.26
+781,12470,Dirección no localizada,169.27
+782,12472,Retraso en entrega,213.81
+783,12497,Dirección no localizada,185.25
+784,12500,Retraso en entrega,129.45

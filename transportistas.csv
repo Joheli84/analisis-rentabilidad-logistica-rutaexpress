@@ -1,0 +1,5 @@
+﻿id_transportista,nombre_transportista,tarifa_kg_extra,sla_dias_prometidos
+1,Paquetexpress,18.5,3
+2,Estafeta Express,22.0,2
+3,Redpack,16.0,4
+4,Logística Sur,14.5,5
